@@ -1,138 +1,38 @@
-# AIFitter - Smart Outfit Recommendations
+👗 AI StyleFit | Smart Outfit Recommendation System
 
-A Django-based web application that uses AI to analyze body measurements and provide personalized clothing recommendations.
+<p align="center"> 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6366f1&center=true&vCenter=true&width=800&lines=AI+Fashion+Assistant;Client-Side+Computer+Vision;Netlify-Ready+Static+App;Built+with+MediaPipe+%26+JavaScript" /> 
+</p>
 
-## Features
+📌 Overview
 
-- AI-powered body measurement analysis using MediaPipe
-- Skin tone detection and color recommendations
-- Size recommendations based on body measurements
-- Product recommendations with images
-- Modern, responsive UI
+StyleFit AI is a serverless, AI-powered web application that uses computer vision to recommend personalized outfits. By running MediaPipe directly in the browser, it analyzes body proportions and skin tones to deliver intelligent fashion suggestions without needing a backend server.
 
-## Project Structure
+✨ Key Features
+- 👕 Real-Time Body Analysis – Uses MediaPipe Pose JS for measurement estimation.
+- 🎨 Skin Tone Detection – Client-side pixel analysis for color palette suggestions.
+- 🚀 Netlify Optimized – 100% static architecture for free, fast hosting.
+- 📸 Camera & Upload Support – Works with both live video and photo uploads.
+- 📱 Fully Responsive – Premium design that feels like a native mobile app.
 
-```
-aifitter/
-├── aifitter/          # Project settings and configuration
-│   ├── __init__.py
-│   ├── settings.py    # Django settings
-│   ├── urls.py        # URL configuration
-│   ├── wsgi.py        # WSGI configuration
-│   └── asgi.py        # ASGI configuration
-├── fitter/            # Main application
-│   ├── __init__.py
-│   ├── models.py
-│   ├── views.py
-│   ├── admin.py
-│   ├── apps.py
-│   ├── static/        # Static files (CSS, JS)
-│   │   ├── css/
-│   │   └── js/
-│   └── templates/     # Templates
-│       └── fitter/
-│           └── index.html
-├── manage.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
+🛠️ Tech Stack
+- Frontend: HTML5, CSS3 (Vanilla), JavaScript (ES6+)
+- AI/ML: MediaPipe Pose, MediaPipe Camera Utils
+- Frameworks: Bootstrap 5 (Styling), FontAwesome (Icons)
 
-## Installation
+⚙️ Quick Start (Hosting)
 
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd aifitter
-```
+1️⃣ Deployment on Netlify:
+- Just connect your GitHub repo to Netlify.
+- Netlify will automatically detect the `index.html` at the root.
 
-2. Create a virtual environment:
-```bash
-python -m venv venv
-```
+2️⃣ Local Running:
+- Simply open `index.html` in any modern browser.
 
-3. Activate the virtual environment:
-- Windows:
-```bash
-venv\Scripts\activate
-```
-- Linux/Mac:
-```bash
-source venv/bin/activate
-```
+🚀 Future Enhancements
+- [ ] Virtual Try-On using Three.js
+- [ ] Extended product catalog via API integration
+- [ ] Progressive Web App (PWA) support for offline use
 
-4. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-5. Run migrations:
-```bash
-python manage.py migrate
-```
-
-6. Create a superuser (optional):
-```bash
-python manage.py createsuperuser
-```
-
-7. Run the development server:
-```bash
-python manage.py runserver
-```
-
-## Environment Variables
-
-For production, set the following environment variables:
-
-- `SECRET_KEY`: Django secret key (generate a new one for production)
-- `DEBUG`: Set to `False` for production
-- `ALLOWED_HOSTS`: Comma-separated list of allowed hosts (e.g., `example.com,www.example.com`)
-
-## Production Deployment
-
-### Collect Static Files
-
-Before deploying, collect all static files:
-
-```bash
-python manage.py collectstatic --noinput
-```
-
-### Settings for Production
-
-The settings file is configured to:
-- Use environment variables for sensitive settings
-- Enable security features when `DEBUG=False`
-- Properly configure static and media files
-
-### Recommended Hosting Platforms
-
-- **Heroku**: Use gunicorn as WSGI server
-- **DigitalOcean**: Use gunicorn with nginx
-- **AWS**: Use Elastic Beanstalk or EC2 with gunicorn
-- **PythonAnywhere**: Direct Django deployment
-
-### WSGI Server
-
-For production, use a WSGI server like Gunicorn:
-
-```bash
-pip install gunicorn
-gunicorn aifitter.wsgi:application
-```
-
-## Dependencies
-
-Key dependencies:
-- Django 4.2.25
-- OpenCV (opencv-contrib-python)
-- MediaPipe
-- NumPy
-
-See `requirements.txt` for the complete list.
-
-## License
-
-This project is licensed under the MIT License.
-
+📜 License
+MIT License
