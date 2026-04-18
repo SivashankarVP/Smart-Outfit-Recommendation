@@ -1,5 +1,5 @@
 """
-Setup script for AIFitter project.
+Setup script for StyleFit AI project.
 """
 from setuptools import setup, find_packages
 
@@ -10,13 +10,13 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
     requirements = [line.strip() for line in fh if line.strip() and not line.startswith("#")]
 
 setup(
-    name="aifitter",
+    name="stylefit-ai",
     version="1.0.0",
-    author="AIFitter Team",
+    author="StyleFit AI Team",
     description="AI-powered outfit recommendation system",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/aifitter",
+    url="https://github.com/SivashankarVP/Smart-Outfit-Recommendation",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",

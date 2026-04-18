@@ -1,10 +1,10 @@
-# 👗 AIFitter - Smart Outfit Recommendation System
+# 👗 StyleFit AI - Smart Outfit Recommendation System
 
 <p align="center"> 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6366f1&center=true&vCenter=true&width=800&lines=AI+Fashion+Assistant;Computer+Vision+Body+Analysis;Smart+Skin+Tone+Detection;Built+with+MediaPipe+%26+Django" /> 
 </p>
 
-![AIFitter Banner](aifitter_banner_1776504928799.png)
+![StyleFit AI Banner](stylefit_ai_banner_1776505056903.png)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-4.2-green.svg)](https://www.djangoproject.com/)
@@ -12,7 +12,8 @@
 [![OpenCV](https://img.shields.io/badge/OpenCV-Latest-orange.svg)](https://opencv.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**AIFitter** (StyleFit AI) is a cutting-edge, AI-powered outfit recommendation system built with **Django**. It leverages advanced computer vision via **MediaPipe** and **OpenCV** to analyze body measurements and skin tones, providing users with personalized size and style recommendations in real-time.
+**StyleFit AI** is a cutting-edge, AI-powered outfit recommendation system built with **Django**. It leverages advanced computer vision via **MediaPipe** and **OpenCV** to analyze body measurements and skin tones, providing users with personalized size and style recommendations in real-time.
+
 
 ---
 

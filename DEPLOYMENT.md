@@ -1,4 +1,4 @@
-# Deployment Guide for AIFitter
+# Deployment Guide for StyleFit AI
 
 ## Quick Start for Production
 
