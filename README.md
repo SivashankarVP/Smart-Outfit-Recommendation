@@ -119,5 +119,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ---
 
 <p align="center">
-  Developed with ❤️ for the future of Fashion AI
+  Developed with ❤️ by <b>Sivashankar V P</b> for the future of Fashion AI
 </p>
